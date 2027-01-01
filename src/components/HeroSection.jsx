@@ -18,8 +18,7 @@ export const HeroSection = () => {
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-          I'm an undergraduate student at Diponegoro University, majoring in Computer Engineering, 
-          and currently in my 7th semester.
+          Computer Engineering graduate from Diponegoro University, focused on web development and growing toward full stack.
         </p>
 
         <div className="pt-4 opacity-0 animate-fade-in-delay-4">
