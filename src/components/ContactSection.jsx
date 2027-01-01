@@ -117,10 +117,10 @@ export const ContactSection = () => {
               <div className="flex flex-col">
                 <span className="text-medium font-semibold m-0 text-left">Email</span>
                 <a
-                  href="mailto:novendraanugrah@gmail.com"
+                  href="mailto:vendraanugrah@gmail.com"
                   className="text-muted-foreground hover:text-primary transition-colors text-medium text-left"
                 >
-                  novendraanugrah@gmail.com
+                  vendraanugrah@gmail.com
                 </a>
               </div>
             </Motion.div>
