@@ -25,7 +25,7 @@ export const SkillCard = ({ skill, index }) => {
       {/* Progress bar */}
       <div className="w-full bg-secondary/50 h-2 rounded-full overflow-hidden">
         <Motion.div
-          className="h-2 rounded-full bg-gradient-to-r from-primary to-purple-500 shadow-[0_0_8px_rgba(139,92,246,0.7)]"
+          className="h-2 rounded-full bg-linear-to-r from-primary to-purple-500 shadow-[0_0_8px_rgba(139,92,246,0.7)]"
           initial={{ width: 0 }}
           animate={inView ? { width: skill.level + "%" } : {}}
           transition={{ duration: 1.2, ease: "easeOut" }}
