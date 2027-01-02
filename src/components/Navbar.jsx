@@ -6,7 +6,9 @@ import { ThemeToggle } from "./ThemeToggle"
 const navItems = [
   { name: "Home", href: "#hero" },
   { name: "About", href: "#about" },
+  { name: "Education", href: "#education" },
   { name: "Skills", href: "#skills" },
+  { name: "Experience", href: "#experience" },
   { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
 ]
@@ -59,7 +61,7 @@ export const Navbar = () => {
         </a>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex space-x-8 order-2 flex-grow justify-center">
+        <div className="hidden md:flex space-x-8 order-2 grow justify-center">
           {navItems.map((item, key) => (
             <a
               key={key}

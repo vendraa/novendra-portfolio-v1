@@ -18,25 +18,30 @@ export const AboutSection = () => {
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
           >
+            <img
+              src="/profile.webp"
+              alt="Portrait of Novendra Anugrah"
+              width="192"
+              height="192"
+              loading="lazy"
+              className="mx-auto h-48 w-48 rounded-full object-cover border-4 border-primary/30"
+            />
+
             <h3 className="text-2xl font-semibold">
-              Computer Engineering Student at Diponegoro University
+              Computer Engineering Graduate &amp; Web Developer
             </h3>
 
             <p className="text-muted-foreground text-justify">
-              I am currently pursuing my bachelor’s degree in Computer Engineering at Universitas Diponegoro. 
-              Throughout my studies, I’ve developed a strong interest in{" "}
-              <span className="text-primary font-medium">Software and Web Development</span>, 
-              <span className="text-primary font-medium"> Computer Networks</span>, and{" "}
-              <span className="text-primary font-medium">Artificial Intelligence</span>. 
-              Recently, I have also started exploring{" "}
-              <span className="text-primary font-medium">Web3 technologies</span>, 
-              as I believe they hold great potential for the future of the internet.
+              I hold a bachelor’s degree in Computer Engineering from Diponegoro University. I build{" "}
+              <span className="text-primary font-medium">Web Applications</span> with Next.js, Laravel,
+              and Django, supported by relational databases.
             </p>
 
             <p className="text-muted-foreground text-justify">
-              With a passion for building impactful solutions, I constantly seek opportunities to 
-              learn, collaborate, and contribute to innovative projects that combine technology 
-              with real-world applications.
+              I also have a background in{" "}
+              <span className="text-primary font-medium">Computer Networking</span> and{" "}
+              <span className="text-primary font-medium">Artificial Intelligence</span>, and I’m eager to keep growing as a
+              full stack developer.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -64,7 +69,7 @@ export const AboutSection = () => {
             {[
               { icon: <Code className="h-6 w-6 text-primary" />, title: "Web Development", desc: "Building responsive websites and web applications using modern frameworks and best practices." },
               { icon: <Server className="h-6 w-6 text-primary" />, title: "Computer Networks", desc: "Understanding and designing reliable, secure, and efficient networking systems." },
-              { icon: <Cpu className="h-6 w-6 text-primary" />, title: "AI & Web3", desc: "Exploring Artificial Intelligence applications and learning about decentralized Web3 technologies." }
+              { icon: <Cpu className="h-6 w-6 text-primary" />, title: "Artificial Intelligence", desc: "Foundational knowledge of AI, backed by Huawei HCIA-AI certification." }
             ].map((item, idx) => (
               <Motion.div
                 key={idx}

@@ -4,6 +4,8 @@ import { Footer } from "../components/Footer";
 import { HeroSection } from "../components/HeroSection";
 import { Navbar } from "../components/Navbar";
 import { ProjectSection } from "../components/ProjectsSection";
+import { ExperienceSection } from "../components/ExperienceSection";
+import { EducationSection } from "../components/EducationSection";
 import { SkillsSection } from "../components/SkillsSection";
 import { Background } from "../components/BackgroundEffect";
 
@@ -21,7 +23,9 @@ export const Home = () => {
             <main>
                 <HeroSection />
                 <AboutSection />
+                <EducationSection />
                 <SkillsSection />
+                <ExperienceSection />
                 <ProjectSection />
                 <ContactSection />
             </main>
