@@ -4,6 +4,7 @@ import { NotFound } from "./pages/NotFound"
 import { Toaster } from "./components/ui/toaster"
 import emailjs from "@emailjs/browser"
 import { useEffect } from "react"
+import MotionConfig from "framer-motion"
 
 function App() {
 
@@ -14,12 +15,14 @@ function App() {
   return (
     <>
       <Toaster />
-      <BrowserRouter>
-        <Routes>
-          <Route index element={<Home />}/>
-          <Route path="*" element={<NotFound />}/>
-        </Routes>
-      </BrowserRouter>
+      <MotionConfig reduceMotion="user">
+        <BrowserRouter>
+          <Routes>
+            <Route index element={<Home />}/>
+            <Route path="*" element={<NotFound />}/>
+          </Routes>
+        </BrowserRouter>
+      </MotionConfig>
     </>
   )
 }

@@ -200,3 +200,10 @@
     animation: cloudMove 12s infinite ease-in-out;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-"] {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
