@@ -8,13 +8,31 @@ import { SiGithub } from "react-icons/si"
 const projects = [
   {
     id: 1,
+    title: "Inventory Management System",
+    description: "A web based inventory management system built with Laravel",
+    images: "/projects/kms.png",
+    tags: ["Laravel", "Bootstrap", "MySQL"],
+    demoUrl: "#",
+    githubUrl: "#"
+  },
+  {
+    id: 2,
     title: "SIGAP",
-    description: "Sistem Informasi Gizi Anak Pudakpayung",
+    description: "Child Nutrition Monitoring and Information System",
     images: "/projects/sigap.png",
-    tags: ["Next.js", "Tailwind CSS"],
+    tags: ["Next.js", "Tailwind CSS", "Prisma ORM", "MySQL"],
     demoUrl: "https://sigap-inky.vercel.app/",
     githubUrl: "#",
   },
+  {
+    id: 3,
+    title: "DEKSTRA",
+    description: "Village Administration Information System",
+    images: "/projects/dekstra.png",
+    tags: ["Next.js", "Tailwind CSS", "Django", "PostgreSQL"],
+    demoUrl: "https://dekstra.web.id",
+    githubUrl: "#",
+  }
 ]
 
 export const ProjectSection = () => {
