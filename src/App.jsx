@@ -4,7 +4,7 @@ import { NotFound } from "./pages/NotFound"
 import { Toaster } from "./components/ui/toaster"
 import emailjs from "@emailjs/browser"
 import { useEffect } from "react"
-import MotionConfig from "framer-motion"
+import { MotionConfig } from "framer-motion"
 
 function App() {
 
